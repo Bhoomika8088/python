@@ -36,4 +36,5 @@ print("Sorted array:", arr)
 
 # Reverse array
 arr.reverse()
+
 print("Reversed array:", arr)
